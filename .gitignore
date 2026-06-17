@@ -1,0 +1,86 @@
+# ===============================
+# Build outputs
+# ===============================
+bin/
+obj/
+out/
+
+# ===============================
+# Visual Studio / Rider / VS Code
+# ===============================
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userprefs
+*.sln.iml
+.resharper/
+.resharper.user
+.resharper_user
+
+# ===============================
+# NuGet
+# ===============================
+packages/
+*.nupkg
+*.snupkg
+
+# ===============================
+# Local databases
+# ===============================
+*.mdf
+*.ldf
+*.db
+*.db-shm
+*.db-wal
+
+# ===============================
+# Logs & runtime files
+# ===============================
+logs/
+*.log
+*.pdb
+
+# ===============================
+# Test & coverage
+# ===============================
+TestResults/
+*.trx
+coverage/
+*.coverage
+OpenCover/
+BenchmarkDotNet.Artifacts/
+
+# ===============================
+# Node (if frontend exists)
+# ===============================
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# ===============================
+# Temporary files
+# ===============================
+tmp/
+temp/
+
+# ===============================
+# OS files
+# ===============================
+.DS_Store
+Thumbs.db
+
+# ===============================
+# Secrets / sensitive files
+# ===============================
+secrets.json
+*.pem
+*.key
+*.pfx
+local.settings.json
+
+# ===============================
+# Dotnet tools
+# ===============================
+.dotnet/tools/
